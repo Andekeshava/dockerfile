@@ -1,4 +1,4 @@
-From almalinux:9
+FROM almalinux:9
 ARG topic="docker" \
     sub_topic="ARG" \
     name="keshava"
