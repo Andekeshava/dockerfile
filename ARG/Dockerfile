@@ -4,3 +4,4 @@ ARG topic="docker" \
     name="keshava"
 ENV topic=${topic}
 RUN echo "Topic is: ${topic}, sub_topic is: ${sub_topic}, name:${name}"
+CMD ["sleep", "infinity"]
